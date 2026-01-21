@@ -1,0 +1,77 @@
+/* Minimal monochrome theme inspired by misty landscape */
+
+@define-color bg #0f0f10;
+@define-color bg-alt #1a1a1c;
+@define-color border #2a2a2d;
+@define-color text #e6e6e6;
+@define-color accent #b5b5b5;
+
+window {
+    background-color: @bg;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0
+    border: 1px solid @border;
+    padding: 12px;
+}
+
+.notification-row {
+    background-color: @bg-alt;
+    border-radius: 6px;
+    padding: 8px;
+    margin-bottom: 8px;
+    border: 1px solid @border;
+}
+
+.notification-row:hover {
+    background-color: @border;
+}
+
+.notification-title {
+    color: @text;
+    font-weight: bold;
+}
+
+.notification-body {
+    color: @text;
+    opacity: 0.85;
+}
+
+.notification-time {
+    color: @accent;
+    font-size: 0.85em;
+}
+
+.control-center {
+    background-color: @bg;
+    border-radius: 10px;
+    border: 1px solid @border;
+    padding: 16px;
+}
+
+.control-center-list {
+    background-color: transparent;
+}
+
+.widget-title {
+    color: @text;
+    font-size: 1.1em;
+    margin-bottom: 6px;
+}
+
+.widget-buttons-grid button {
+    background-color: @bg-alt;
+    border-radius: 6px;
+    border: 1px solid @border;
+    color: @text;
+}
+
+.widget-buttons-grid button:hover {
+    background-color: @border;
+}
+
+.dnd-widget {
+    color: @text;
+}
+

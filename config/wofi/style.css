@@ -1,0 +1,55 @@
+window {
+    margin: 0px;
+    background-color: rgba(15, 17, 26, 0.90); /* deep charcoal */
+    border-top-left-radius: 14px;
+    border-top-right-radius: 14px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    padding: 10px;
+}
+
+#inner-box {
+    padding: 15px;
+}
+
+#outer-box {
+    padding: 15px;
+}
+
+#input {
+    margin: 5px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid #3a3a3c; /* soft slate */
+    color: #e6e6e6;            /* moonlight text */
+    background-color: rgba(26, 29, 46, 0.45);
+}
+
+#text {
+    margin: 5px;
+    color: #e6e6e6;
+    padding-left: 8px;
+}
+
+#entry {
+    padding: 4px;
+    margin: 5px;
+    background-color: rgba(26, 29, 46, 0.25);
+    transition: all 0.2s ease;
+    border-radius: 6px;
+}
+
+#entry:selected {
+    background-color: rgba(180, 180, 180, 0.85); /* silver highlight */
+    color: #0f111a;
+    border: none;
+}
+
+#text:selected {
+    color: #0f111a;
+}
+
+scrollbar slider {
+    background-color: rgba(180, 180, 180, 0.35); /* subtle silver */
+    border-radius: 6px;
+}

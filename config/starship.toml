@@ -1,0 +1,142 @@
+format = """
+[](fg:#0f0f10)\
+$username\
+[](bg:#1a1a1c fg:#0f0f10)\
+$directory\
+[](fg:#1a1a1c bg:#2a2a2d)\
+$git_branch\
+$git_status\
+[](fg:#2a2a2d bg:#3a3a3c)\
+$c\
+$elixir\
+$elm\
+$golang\
+$haskell\
+$java\
+$julia\
+$nodejs\
+$nim\
+$rust\
+$scala\
+[](fg:#3a3a3c bg:#4a4a4c)\
+$time\
+[](fg:#4a4a4c)
+[](fg:#0f0f10)\
+[$character](bg:#0f0f10)\
+[](fg:#0f0f10 bg:#1a1a1c)\
+[](fg:#1a1a1c bg:#2a2a2d)\
+[ ](fg:#2a2a2d)
+"""
+
+# USERNAME
+[username]
+show_always = true
+style_user = "bg:#0f0f10 fg:#e6e6e6"
+style_root = "bg:#0f0f10 fg:#e6e6e6"
+format = '[ $user ]($style)'
+
+# DIRECTORY
+[directory]
+style = "bg:#1a1a1c fg:#e6e6e6"
+format = "[ $path ]($style)"
+truncate_to_repo = false
+truncation_length = 4
+truncation_symbol = "…/"
+
+[directory.substitutions]
+"Documents" = " "
+"Downloads" = " "
+"Pictures" = " "
+
+# LANGUAGE MODULES (all unified slate background)
+[c]
+symbol = " "
+style = "bg:#3a3a3c fg:#e6e6e6"
+format = '[ $symbol ($version) ]($style)'
+
+[docker_context]
+symbol = " "
+style = "bg:#3a3a3c fg:#e6e6e6"
+format = '[ $symbol $context ]($style) $path'
+
+[elixir]
+symbol = " "
+style = "bg:#3a3a3c fg:#e6e6e6"
+format = '[ $symbol ($version) ]($style)'
+
+[elm]
+symbol = " "
+style = "bg:#3a3a3c fg:#e6e6e6"
+format = '[ $symbol ($version) ]($style)'
+
+[git_branch]
+symbol = ""
+style = "bg:#2a2a2d fg:#e6e6e6"
+format = '[ $symbol $branch ]($style)'
+
+[git_status]
+style = "bg:#2a2a2d fg:#b5b5b5"
+format = '[$all_status$ahead_behind]($style)'
+conflicted = "= "
+ahead = "⇡ "
+behind = "⇣ "
+diverged = "⇕ "
+untracked = "? "
+stashed = "$ "
+modified = "! "
+staged = "+ "
+renamed = "» "
+deleted = "✘ "
+
+[golang]
+symbol = " "
+style = "bg:#3a3a3c fg:#e6e6e6"
+format = '[ $symbol ($version) ]($style)'
+
+[haskell]
+symbol = " "
+style = "bg:#3a3a3c fg:#e6e6e6"
+format = '[ $symbol ($version) ]($style)'
+
+[java]
+symbol = " "
+style = "bg:#3a3a3c fg:#e6e6e6"
+format = '[ $symbol ($version) ]($style)'
+
+[julia]
+symbol = " "
+style = "bg:#3a3a3c fg:#e6e6e6"
+format = '[ $symbol ($version) ]($style)'
+
+[nodejs]
+symbol = ""
+style = "bg:#3a3a3c fg:#e6e6e6"
+format = '[ $symbol ($version) ]($style)'
+
+[nim]
+symbol = " "
+style = "bg:#3a3a3c fg:#e6e6e6"
+format = '[ $symbol ($version) ]($style)'
+
+[rust]
+symbol = ""
+style = "bg:#3a3a3c fg:#e6e6e6"
+format = '[ $symbol ($version) ]($style)'
+
+[scala]
+symbol = " "
+style = "bg:#3a3a3c fg:#e6e6e6"
+format = '[ $symbol ($version) ]($style)'
+
+# TIME
+[time]
+disabled = false
+time_format = "%R"
+style = "bg:#4a4a4c fg:#e6e6e6"
+format = '[ 祥$time]($style)'
+
+# PROMPT CHARACTER
+[character]
+format = " $symbol"
+success_symbol = "[](bg:#0f0f10 fg:#e6e6e6)"
+error_symbol = "[👎](bg:#0f0f10 fg:#e6e6e6)"
