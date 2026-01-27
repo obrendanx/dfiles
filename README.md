@@ -57,4 +57,6 @@ SDDM
 Wlogout
 Waybar
 tiemshift-gtk
+fastfetch
+Swaync
 ...
