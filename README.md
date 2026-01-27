@@ -1,9 +1,9 @@
-# Project Header
-A short description of what this document is about.
+# DOTFILES
+My Dotfiles for arch
 
 ---
 
-## 🔗 Links
+## Links
 A few useful references:
 
 - [Waybar](https://github.com/binoymanoj/Hypr-Arch)
@@ -53,7 +53,8 @@ Starship
 Hypr
 Hyprpaper
 Hyprlock
-SDD<
+SDDM
 Wlogout
 Waybar
+tiemshift-gtk
 ...
