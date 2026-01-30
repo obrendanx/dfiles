@@ -1,0 +1,12 @@
+#!/bin/sh
+rofi -dmenu -p "NNN HELP" << 'EOF'
+Enter      Open file/dir
+e          Edit in $EDITOR
+Space      Mark file
+d          Delete
+c          Copy
+m          Move
+f          Filter
+?          Help inside nnn
+!          Shell
+EOF
