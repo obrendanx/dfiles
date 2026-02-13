@@ -1,0 +1,21 @@
+@define-color foreground rgb(220,220,220);
+@define-color backgroundCol rgb(28,28,30);
+
+@define-color color0  rgb(28,28,30);
+@define-color color1  rgb(90,80,78);
+@define-color color2  rgb(110,118,112);
+@define-color color3  rgb(150,150,140);
+@define-color color4  rgb(120,130,150);
+@define-color color5  rgb(160,155,165);
+@define-color color6  rgb(130,145,140);
+@define-color color7  rgb(200,200,200);
+
+@define-color color8  rgb(60,60,65);
+@define-color color9  rgb(120,105,100);
+@define-color color10 rgb(140,150,145);
+@define-color color11 rgb(170,170,160);
+@define-color color12 rgb(150,160,175);
+@define-color color13 rgb(180,175,185);
+@define-color color14 rgb(155,165,160);
+@define-color color15 rgb(230,230,230);
+
